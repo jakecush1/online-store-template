@@ -1,0 +1,141 @@
+{
+  "name": "Made North",
+  "tagline": "Handmade in Canada. Made to order. Shipped anywhere.",
+  "description": "A small collective of Canadian makers. Woodwork, camp gear, soap, music, and the games, books and prints of Pangea. Handmade to order and shipped worldwide.",
+  "email": "hello@example.com",
+  "location": "British Columbia, Canada",
+  "homeProvince": "BC",
+  "currency": "CAD",
+  "orderPrefix": "MN",
+
+  "announcements": [
+    "Every piece is made to order in Canada",
+    "We ship worldwide",
+    "Free Canadian shipping on orders over $200"
+  ],
+
+  "social": {
+    "instagram": "",
+    "facebook": "",
+    "pinterest": ""
+  },
+
+  "hero": {
+    "eyebrow": "A Canadian makers' collective",
+    "heading": "Made by hand, made for you.",
+    "text": "Nothing here sits on a shelf. You order it, one of us builds, sews, pours or prints it, and it ships from our workshop to wherever you are.",
+    "image": "/hero.svg",
+    "primaryLink": { "label": "Shop everything", "href": "/shop" },
+    "secondaryLink": { "label": "Request a custom piece", "href": "/custom-orders" }
+  },
+
+  "values": [
+    { "title": "Made to order", "text": "We start your piece when you order it, so nothing is mass-produced or wasted." },
+    { "title": "Handmade in Canada", "text": "Built, sewn, poured and printed in small home workshops." },
+    { "title": "Ships anywhere", "text": "Carefully packed and sent across Canada, to the US and worldwide." },
+    { "title": "Custom welcome", "text": "Different size, wood or colour? Ask and we will build it." }
+  ],
+
+  "story": {
+    "heading": "A few makers, one small shop",
+    "paragraphs": [
+      "Made North started around a kitchen table: a woodworker, a soap maker, a bookbinder and a couple of people who spend too much time outdoors. We each make things the slow way and figured they belonged in one place.",
+      "Because every order is made after you place it, lead times are a little longer than a warehouse could offer. In return you get something built for you, by someone who will answer your email."
+    ],
+    "image": "/products/shaker-step-stool.svg"
+  },
+
+  "process": [
+    { "title": "You order", "text": "Choose your options and check out. Add a note if you would like something adjusted." },
+    { "title": "We make it", "text": "Your piece is built by hand. Each product page lists its usual lead time." },
+    { "title": "It ships to you", "text": "We pack it carefully and email you tracking as soon as it leaves the workshop." }
+  ],
+
+  "spotlightCollections": ["moms-soap", "pangea-products", "music"],
+
+  "customOrders": {
+    "heading": "Something specific in mind?",
+    "text": "Most of what we make started as someone's request. Send us the size, wood, colour or idea and we will reply with a quote and a timeline."
+  },
+
+  "payments": {
+    "accepted": ["Visa", "Mastercard", "Amex", "Apple Pay", "Google Pay", "PayPal", "Interac e-Transfer"],
+    "etransfer": {
+      "enabled": true,
+      "email": "payments@example.com",
+      "holdDays": 5,
+      "note": "Auto-deposit is on, so you will not be asked for a security question."
+    }
+  },
+
+  "shipping": {
+    "pickup": {
+      "enabled": true,
+      "label": "Local pickup",
+      "note": "Free. We will email you to arrange a pickup time once your order is ready."
+    },
+    "classes": {
+      "small": "Small parcel",
+      "medium": "Large parcel",
+      "oversized": "Furniture and freight",
+      "digital": "Digital download"
+    },
+    "zones": [
+      {
+        "id": "canada",
+        "name": "Canada",
+        "countries": ["CA"],
+        "freeOver": 200,
+        "rates": {
+          "small": { "first": 12, "additional": 2 },
+          "medium": { "first": 24, "additional": 8 },
+          "oversized": { "first": 120, "additional": 60 }
+        }
+      },
+      {
+        "id": "usa",
+        "name": "United States",
+        "countries": ["US"],
+        "freeOver": null,
+        "rates": {
+          "small": { "first": 18, "additional": 3 },
+          "medium": { "first": 38, "additional": 12 },
+          "oversized": { "first": 220, "additional": 110 }
+        }
+      },
+      {
+        "id": "international",
+        "name": "International",
+        "countries": ["*"],
+        "freeOver": null,
+        "rates": {
+          "small": { "first": 32, "additional": 6 },
+          "medium": { "first": 70, "additional": 25 },
+          "oversized": { "first": 480, "additional": 240 }
+        }
+      }
+    ],
+    "excludedCountries": []
+  },
+
+  "tax": {
+    "enabled": false,
+    "label": "GST/HST",
+    "taxShipping": true,
+    "ratesByProvince": {
+      "AB": 5,
+      "BC": 5,
+      "MB": 5,
+      "NB": 15,
+      "NL": 15,
+      "NS": 14,
+      "NT": 5,
+      "NU": 5,
+      "ON": 13,
+      "PE": 15,
+      "QC": 5,
+      "SK": 5,
+      "YT": 5
+    }
+  }
+}

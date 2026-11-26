@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+  <rect width="1000" height="1000" fill="#DADFE3"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#C6CFD7"/>
+  <ellipse cx="500" cy="812" rx="340" ry="16" fill="#3B2F22" opacity="0.18"/>
+  <g transform="rotate(-4 500 550)">
+    <rect x="176" y="322" width="648" height="456" rx="12" fill="#23364A"/>
+    <rect x="192" y="336" width="308" height="428" fill="#FBF7EF"/>
+    <rect x="500" y="336" width="308" height="428" fill="#F6EFE3"/>
+    <path d="M500 336v428" stroke="#D9CBB6" stroke-width="4"/>
+    <path d="M220 390h250M220 400h250M220 410h250M220 420h250M220 430h250M220 474h250M220 484h250M220 494h250M220 504h250M220 514h250M220 558h250M220 568h250M220 578h250M220 588h250M220 598h250M220 642h250M220 652h250M220 662h250M220 672h250M220 682h250" stroke="#7A7268" stroke-width="2"/>
+    <path d="M530 390h250M530 400h250M530 410h250M530 420h250M530 430h250M530 474h250M530 484h250M530 494h250M530 504h250M530 514h250M530 558h250M530 568h250M530 578h250M530 588h250M530 598h250M530 642h250M530 652h250M530 662h250M530 672h250M530 682h250" stroke="#7A7268" stroke-width="2"/>
+    <ellipse cx="560" cy="420" rx="9" ry="7" fill="#24211D" transform="rotate(-20 560 420)"/><path d="M568 418v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="604" cy="410" rx="9" ry="7" fill="#24211D" transform="rotate(-20 604 410)"/><path d="M612 408v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="648" cy="400" rx="9" ry="7" fill="#24211D" transform="rotate(-20 648 400)"/><path d="M656 398v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="692" cy="410" rx="9" ry="7" fill="#24211D" transform="rotate(-20 692 410)"/><path d="M700 408v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="736" cy="430" rx="9" ry="7" fill="#24211D" transform="rotate(-20 736 430)"/><path d="M744 428v-46" stroke="#24211D" stroke-width="3"/>
+    <ellipse cx="566" cy="514" rx="9" ry="7" fill="#24211D" transform="rotate(-20 566 514)"/><path d="M574 512v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="622" cy="494" rx="9" ry="7" fill="#24211D" transform="rotate(-20 622 494)"/><path d="M630 492v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="678" cy="504" rx="9" ry="7" fill="#24211D" transform="rotate(-20 678 504)"/><path d="M686 502v-46" stroke="#24211D" stroke-width="3"/><ellipse cx="734" cy="484" rx="9" ry="7" fill="#24211D" transform="rotate(-20 734 484)"/><path d="M742 482v-46" stroke="#24211D" stroke-width="3"/>
+    <path d="M500 764v34l-14-12-14 12v-34Z" fill="#C96F4A"/>
+  </g>
+</svg>

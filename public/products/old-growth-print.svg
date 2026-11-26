@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+  <rect width="1000" height="1000" fill="#DADFE3"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#C6CFD7"/>
+  <ellipse cx="506" cy="842" rx="260" ry="12" fill="#3B2F22" opacity="0.18"/>
+  <rect x="262" y="194" width="500" height="640" fill="#3B2F22" opacity="0.12"/>
+  <rect x="250" y="180" width="500" height="640" fill="#FBF7EF"/>
+  <clipPath id="grove"><rect x="300" y="232" width="400" height="460"/></clipPath>
+  <g clip-path="url(#grove)">
+    <rect x="300" y="232" width="400" height="460" fill="#F2E6D4"/>
+    <circle cx="500" cy="372" r="104" fill="#E3C28A"/>
+    <path d="M296 692l35 -250l35 250Z" fill="#5F7A68"/><path d="M352 692l35 -300l35 300Z" fill="#5F7A68"/><path d="M420 692l35 -240l35 240Z" fill="#5F7A68"/><path d="M486 692l35 -310l35 310Z" fill="#5F7A68"/><path d="M556 692l35 -260l35 260Z" fill="#5F7A68"/><path d="M622 692l35 -300l35 300Z" fill="#5F7A68"/><path d="M676 692l35 -236l35 236Z" fill="#5F7A68"/>
+    <path d="M286 700l46 -330l46 330Z" fill="#1E2F26"/><path d="M372 700l46 -392l46 392Z" fill="#1E2F26"/><path d="M470 700l46 -340l46 340Z" fill="#1E2F26"/><path d="M560 700l46 -400l46 400Z" fill="#1E2F26"/><path d="M644 700l46 -350l46 350Z" fill="#1E2F26"/>
+    <g stroke="#F2E6D4" stroke-width="3" opacity="0.5"><path d="M332 640v52M418 620v72M516 636v56M606 616v76M690 640v52"/></g>
+  </g>
+  <g stroke="#8A8378" stroke-width="3" stroke-linecap="round"><path d="M300 738c14-10 20 8 34-2s18 4 30-2M652 738h48"/></g>
+</svg>

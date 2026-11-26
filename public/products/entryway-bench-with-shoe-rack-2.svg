@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="230 300 540 540" role="img">
+  <rect width="1000" height="1000" fill="#EADFCB"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#DDCDB2"/>
+  <ellipse cx="500" cy="840" rx="350" ry="16" fill="#3B2F22" opacity="0.18"/>
+  <rect x="244" y="704" width="512" height="20" fill="#A8734A"/>
+  <g fill="#8A5A35"><rect x="244" y="690" width="512" height="6"/><rect x="244" y="676" width="512" height="6" opacity="0.6"/></g>
+  <path d="M300 690v-78h46v44h34q20 0 20 20v14Z" fill="#5B3A24"/>
+  <path d="M386 690v-78h46v44h34q20 0 20 20v14Z" fill="#6B4428"/>
+  <path d="M540 690v-96h44v62h30q18 0 18 18v16Z" fill="#3E5A48"/>
+  <path d="M632 690v-96h44v62h30q18 0 18 18v16Z" fill="#4B6B56"/>
+  <rect x="200" y="506" width="46" height="326" fill="#B98652"/>
+  <rect x="754" y="506" width="46" height="326" fill="#B98652"/>
+  <rect x="166" y="466" width="668" height="42" rx="6" fill="#D2A873"/>
+  <rect x="166" y="494" width="668" height="14" rx="6" fill="#B98652"/>
+  <g stroke="#B98652" stroke-width="3"><path d="M210 480h240M520 484h260"/></g>
+  <rect x="246" y="508" width="508" height="22" fill="#A8734A"/>
+</svg>

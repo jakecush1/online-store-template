@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+  <rect width="1000" height="1000" fill="#E4DDE4"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#D3C8D5"/>
+  <ellipse cx="500" cy="780" rx="350" ry="16" fill="#3B2F22" opacity="0.18"/>
+  <rect x="166" y="316" width="668" height="430" rx="20" fill="#1C1C1E"/>
+  <clipPath id="screen"><rect x="180" y="330" width="640" height="360" rx="8"/></clipPath>
+  <g clip-path="url(#screen)">
+    <rect x="180" y="330" width="640" height="360" fill="#23364A"/>
+    <circle cx="500" cy="560" r="130" fill="#F1C7A0"/><path d="M180 600q160-90 320-20t320-40v150H180Z" fill="#16253A"/>
+    <rect x="180" y="330" width="640" height="360" fill="#000" opacity="0.12"/>
+  </g>
+  <circle cx="500" cy="510" r="66" fill="#FBF7EF" opacity="0.95"/>
+  <path d="M478 474v72l62-36Z" fill="#1C1C1E"/>
+  <rect x="190" y="708" width="620" height="8" rx="4" fill="#4A4A4E"/>
+  <rect x="190" y="708" width="210" height="8" rx="4" fill="#C96F4A"/>
+  <circle cx="400" cy="712" r="11" fill="#FBF7EF"/>
+</svg>

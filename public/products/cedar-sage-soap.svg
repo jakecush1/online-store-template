@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+  <rect width="1000" height="1000" fill="#F0E4DA"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#E6D3C4"/>
+  <ellipse cx="500" cy="800" rx="260" ry="18" fill="#3B2F22" opacity="0.18"/>
+  <g transform="rotate(-9 520 500)"><rect x="330" y="420" width="400" height="190" rx="30" fill="#87967A"/></g>
+  <rect x="290" y="560" width="420" height="210" rx="32" fill="#9DAA8A"/>
+  <rect x="290" y="560" width="420" height="60" rx="30" fill="#FFFFFF" opacity="0.16"/>
+  <rect x="412" y="546" width="176" height="238" fill="#F8F1E6"/>
+  <rect x="412" y="546" width="176" height="238" fill="none" stroke="#D9CBB6" stroke-width="3"/>
+  <rect x="440" y="628" width="120" height="10" fill="#3F3A33"/>
+  <rect x="456" y="652" width="88" height="7" fill="#8C8376"/>
+  <rect x="470" y="672" width="60" height="7" fill="#8C8376"/>
+  <circle cx="500" cy="592" r="14" fill="none" stroke="#3F3A33" stroke-width="3"/>
+  <g fill="none" stroke="#4E6A4F" stroke-width="7" stroke-linecap="round">
+    <path d="M700 520c30-50 60-90 110-130"/>
+    <path d="M722 488l-34-12M722 488l8-36M748 452l-34-10M748 452l6-36M776 420l-32-8M776 420l4-34M800 398l-26-2"/>
+  </g>
+</svg>

@@ -1,0 +1,37 @@
+[
+  {
+    "slug": "woodshop",
+    "name": "The Woodshop",
+    "tagline": "Birdhouses, boards and furniture",
+    "description": "Solid wood, hand-cut joinery and oil finishes. Birdhouses for the garden, boards for the kitchen and furniture built to be handed down.",
+    "image": "/products/cedar-birdhouse.svg"
+  },
+  {
+    "slug": "ybc-camping-gear",
+    "name": "YBC Camping Gear",
+    "tagline": "Canvas, wood and steel for camp",
+    "description": "Camp gear sewn, carved and forged for people who would rather repair than replace. Waxed canvas, hardwood, leather and hand-forged steel.",
+    "image": "/products/hand-forged-camp-axe.svg"
+  },
+  {
+    "slug": "moms-soap",
+    "name": "Mom's Soap",
+    "tagline": "Small-batch cold process soap",
+    "description": "Cold process soap made in small batches and cured for six weeks. Plant oils, clays and botanicals, with no synthetic fragrance or colour.",
+    "image": "/products/cedar-sage-soap.svg"
+  },
+  {
+    "slug": "pangea-products",
+    "name": "Pangea Products",
+    "tagline": "Games, books, prints and notebooks",
+    "description": "Everything from Pangea in one place: the video game Anu, books, hand-pulled prints and notebooks.",
+    "image": "/products/anu-video-game.svg"
+  },
+  {
+    "slug": "music",
+    "name": "Music",
+    "tagline": "Albums, merch, software and videos",
+    "description": "Records from Diploids, Thunes, YBC and the side projects, plus shirts, patches, mixtapes, the Room 808 software and the music videos.",
+    "image": "/products/diploids-album-one.svg"
+  }
+]

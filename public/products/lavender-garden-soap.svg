@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+  <rect width="1000" height="1000" fill="#F0E4DA"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#E6D3C4"/>
+  <ellipse cx="500" cy="800" rx="260" ry="18" fill="#3B2F22" opacity="0.18"/>
+  <g transform="rotate(-9 520 500)"><rect x="330" y="420" width="400" height="190" rx="30" fill="#A795BA"/></g>
+  <rect x="290" y="560" width="420" height="210" rx="32" fill="#BBAACB"/>
+  <rect x="290" y="560" width="420" height="60" rx="30" fill="#FFFFFF" opacity="0.16"/>
+  <rect x="412" y="546" width="176" height="238" fill="#F8F1E6"/>
+  <rect x="412" y="546" width="176" height="238" fill="none" stroke="#D9CBB6" stroke-width="3"/>
+  <rect x="440" y="628" width="120" height="10" fill="#3F3A33"/>
+  <rect x="456" y="652" width="88" height="7" fill="#8C8376"/>
+  <rect x="470" y="672" width="60" height="7" fill="#8C8376"/>
+  <circle cx="500" cy="592" r="14" fill="none" stroke="#3F3A33" stroke-width="3"/>
+  <g fill="none" stroke="#5C7A5A" stroke-width="6" stroke-linecap="round">
+    <path d="M760 560c-4-70 4-120 20-170M800 560c4-60 16-110 40-150M724 560c-10-50-14-90-10-130"/>
+  </g>
+  <g fill="#7B62A3">
+    <ellipse cx="776" cy="412" rx="9" ry="14"/><ellipse cx="770" cy="444" rx="9" ry="14"/><ellipse cx="782" cy="380" rx="8" ry="12"/><ellipse cx="766" cy="476" rx="9" ry="14"/>
+    <ellipse cx="832" cy="430" rx="9" ry="14" transform="rotate(20 832 430)"/><ellipse cx="820" cy="460" rx="9" ry="14" transform="rotate(20 820 460)"/><ellipse cx="844" cy="402" rx="8" ry="12" transform="rotate(20 844 402)"/>
+    <ellipse cx="714" cy="450" rx="9" ry="14" transform="rotate(-8 714 450)"/><ellipse cx="718" cy="482" rx="9" ry="14" transform="rotate(-8 718 482)"/><ellipse cx="712" cy="420" rx="8" ry="12" transform="rotate(-8 712 420)"/>
+  </g>
+</svg>

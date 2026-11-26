@@ -1,0 +1,953 @@
+[
+  {
+    "slug": "cedar-birdhouse",
+    "name": "Cedar Birdhouse",
+    "collection": "woodshop",
+    "price": 68,
+    "summary": "A classic pitched-roof birdhouse in western red cedar, sized for wrens, chickadees and nuthatches.",
+    "description": [
+      "Built from rough-sawn western red cedar, which weathers to a soft silver and lasts for years outdoors without any finish.",
+      "The floor has drainage gaps, the walls are vented under the eaves, and one side swings open so you can clean it out each fall."
+    ],
+    "details": [
+      "Western red cedar, 3/4 inch thick",
+      "1 1/8 inch entrance hole",
+      "About 7 x 7 x 11 inches",
+      "Stainless steel screws, no glue or paint inside",
+      "Side panel opens for cleaning"
+    ],
+    "care": "Leave it unfinished. Clean out old nesting material once a year in late fall.",
+    "images": ["/products/cedar-birdhouse.svg", "/products/cedar-birdhouse-2.svg"],
+    "options": [
+      {
+        "name": "Roof",
+        "values": [
+          "Natural cedar",
+          { "label": "Charred cedar", "add": 8 },
+          { "label": "Copper cap", "add": 24 }
+        ]
+      }
+    ],
+    "leadTime": "Made in 2 to 3 weeks",
+    "shipping": "medium",
+    "featured": true
+  },
+  {
+    "slug": "chickadee-nest-box",
+    "name": "Chickadee Nest Box",
+    "collection": "woodshop",
+    "price": 54,
+    "summary": "A slim, slant-roofed nest box built to the dimensions chickadees actually choose.",
+    "description": [
+      "A simple box with the right proportions: a deep cavity, a small entrance and a roof that overhangs enough to keep rain and raccoons out.",
+      "It mounts flat to a post, fence or tree with two screws through the back board."
+    ],
+    "details": [
+      "Western red cedar",
+      "1 1/8 inch entrance hole with a hardwood guard",
+      "About 5 x 6 x 13 inches",
+      "Hinged roof for cleaning",
+      "Mounting screws included"
+    ],
+    "care": "Mount 5 to 15 feet up, facing away from prevailing wind.",
+    "images": ["/products/chickadee-nest-box.svg", "/products/chickadee-nest-box-2.svg"],
+    "leadTime": "Made in 2 to 3 weeks",
+    "shipping": "medium"
+  },
+  {
+    "slug": "chess-and-cutting-board",
+    "name": "Chess and Cutting Board",
+    "collection": "woodshop",
+    "price": 195,
+    "summary": "A thick end-grain board in walnut and maple, laid out as a full chessboard. Cut on it, serve on it, play on it.",
+    "description": [
+      "The 64 squares are end-grain blocks of black walnut and hard maple. End grain is easy on knives and heavy enough to stay put, and it happens to make a proper chessboard.",
+      "Order the board on its own, or add a set of 32 hand-turned chess pieces in matching walnut and maple."
+    ],
+    "details": [
+      "Black walnut and hard maple, end grain",
+      "8 x 8 squares, 2 inches each, with a walnut border",
+      "About 18 x 18 inches and 1 3/4 inches thick",
+      "Finished with food-safe mineral oil and beeswax",
+      "Chess pieces are turned by hand, weighted and felted, with a 3 inch king"
+    ],
+    "care": "Hand wash and dry upright. Re-oil whenever it starts to look dry. Never put it in the dishwasher.",
+    "images": ["/products/chess-and-cutting-board.svg", "/products/chess-and-cutting-board-2.svg"],
+    "options": [
+      {
+        "name": "Chess pieces",
+        "values": ["Board only", { "label": "With chess pieces", "add": 165 }]
+      }
+    ],
+    "leadTime": "Made in 3 to 4 weeks",
+    "shipping": "medium",
+    "featured": true
+  },
+  {
+    "slug": "shaker-step-stool",
+    "name": "Shaker Step Stool",
+    "collection": "woodshop",
+    "price": 185,
+    "summary": "A two-step stool with hand-cut dovetails, sturdy enough for adults and light enough for kids to drag around.",
+    "description": [
+      "Based on the step stools Shaker workshops built for reaching tall cupboards. Two steps, dovetailed sides and nothing extra.",
+      "It gets used as a stool, a plant stand, a bedside table and a seat for putting on boots."
+    ],
+    "details": [
+      "Solid hardwood, your choice of species",
+      "Hand-cut dovetail joints",
+      "About 16 x 14 x 16 inches",
+      "Hardwax oil finish",
+      "Holds 300 lb"
+    ],
+    "care": "Wipe with a damp cloth. Refresh with hardwax oil every few years if it sees heavy use.",
+    "images": ["/products/shaker-step-stool.svg", "/products/shaker-step-stool-2.svg"],
+    "options": [
+      {
+        "name": "Wood",
+        "values": [
+          "Maple",
+          { "label": "Cherry", "add": 20 },
+          { "label": "Walnut", "add": 45 }
+        ]
+      }
+    ],
+    "leadTime": "Made in 3 to 4 weeks",
+    "shipping": "medium"
+  },
+  {
+    "slug": "live-edge-maple-bench",
+    "name": "Live-Edge Maple Bench",
+    "collection": "woodshop",
+    "price": 640,
+    "summary": "A solid maple slab bench with one natural edge, built for an entryway, a hallway or the end of a bed.",
+    "description": [
+      "Each bench starts as a single slab of locally milled bigleaf maple. One edge is left as the tree grew it and the other is planed straight to sit against a wall.",
+      "The legs are joined with wedged through-tenons, so there is no hardware to loosen over time."
+    ],
+    "details": [
+      "Bigleaf maple slab, about 1 3/4 inches thick",
+      "Wedged through-tenon legs",
+      "18 inches high, 12 to 14 inches deep",
+      "Hardwax oil finish",
+      "Every slab is different, so we send a photo for approval before finishing"
+    ],
+    "care": "Wipe up spills promptly. Refresh with hardwax oil as needed.",
+    "images": ["/products/live-edge-maple-bench.svg", "/products/live-edge-maple-bench-2.svg"],
+    "options": [
+      {
+        "name": "Length",
+        "values": [
+          "36 inches",
+          { "label": "48 inches", "add": 120 },
+          { "label": "60 inches", "add": 240 }
+        ]
+      }
+    ],
+    "leadTime": "Made in 5 to 7 weeks",
+    "shipping": "oversized",
+    "featured": true
+  },
+  {
+    "slug": "solid-wood-coffee-table",
+    "name": "Solid Wood Coffee Table",
+    "collection": "woodshop",
+    "price": 780,
+    "summary": "A low, sturdy coffee table with tapered legs and a shelf underneath for books and blankets.",
+    "description": [
+      "A solid hardwood top on a mortise-and-tenon base, with no screws holding it together. The lower shelf keeps the top clear.",
+      "The standard size suits most sofas. If you need it longer, lower or narrower, ask and we will build it to fit."
+    ],
+    "details": [
+      "Solid hardwood, your choice of species",
+      "About 44 x 22 inches and 17 inches high",
+      "Mortise-and-tenon joinery",
+      "Lower shelf",
+      "Hardwax oil finish"
+    ],
+    "care": "Use coasters for hot mugs. Wipe with a damp cloth and refresh with hardwax oil every few years.",
+    "images": ["/products/solid-wood-coffee-table.svg", "/products/solid-wood-coffee-table-2.svg"],
+    "options": [
+      {
+        "name": "Wood",
+        "values": [
+          "Maple",
+          { "label": "Cherry", "add": 60 },
+          { "label": "Walnut", "add": 140 }
+        ]
+      }
+    ],
+    "leadTime": "Made in 5 to 7 weeks",
+    "shipping": "oversized"
+  },
+  {
+    "slug": "entryway-bench-with-shoe-rack",
+    "name": "Entryway Bench with Shoe Rack",
+    "collection": "woodshop",
+    "price": 520,
+    "summary": "A solid wood bench with a slatted shoe shelf below, built to the width of your entryway.",
+    "description": [
+      "Somewhere to sit and pull on boots, with the shoes kept off the floor underneath. Every one is built to measure.",
+      "Send us the width of the space, how many pairs it needs to hold and the wood you like. The price shown is a starting point for a 36 inch bench in maple. We send a drawing and a firm quote before any wood is cut."
+    ],
+    "details": [
+      "Built to your width, from 30 to 72 inches",
+      "One or two slatted shoe shelves",
+      "Maple, ash, cherry, white oak or walnut",
+      "Mortise-and-tenon joinery",
+      "Hardwax oil finish"
+    ],
+    "images": [
+      "/products/entryway-bench-with-shoe-rack.svg",
+      "/products/entryway-bench-with-shoe-rack-2.svg"
+    ],
+    "leadTime": "Made in 5 to 7 weeks",
+    "shipping": "oversized",
+    "quoteOnly": true
+  },
+  {
+    "slug": "custom-harvest-table",
+    "name": "Custom Harvest Table",
+    "collection": "woodshop",
+    "price": 2400,
+    "summary": "A trestle dining table built to your room, in your choice of wood. Priced by size and species.",
+    "description": [
+      "Tell us how many people you need to seat and the space you have, and we will draw up a table to fit. The price shown is a starting point for a six-foot table in maple.",
+      "We send drawings and a firm quote before any wood is cut."
+    ],
+    "details": [
+      "Solid hardwood top, 1 1/2 inches thick",
+      "Knock-down trestle base for moving and shipping",
+      "Lengths from 5 to 10 feet",
+      "Maple, ash, cherry, white oak or walnut",
+      "Hardwax oil finish"
+    ],
+    "images": ["/products/custom-harvest-table.svg", "/products/custom-harvest-table-2.svg"],
+    "leadTime": "Made in 8 to 12 weeks",
+    "shipping": "oversized",
+    "quoteOnly": true
+  },
+  {
+    "slug": "hand-forged-camp-axe",
+    "name": "Hand-Forged Camp Axe",
+    "collection": "ybc-camping-gear",
+    "price": 240,
+    "summary": "A camp axe forged by hand and hung on a hickory handle, for splitting kindling and limbing firewood.",
+    "description": [
+      "The head is forged from high-carbon steel, hardened, and ground to an edge that takes a proper sharpening. The handle is shaped from straight-grained hickory.",
+      "It comes sharp, with a leather mask to cover the edge in your pack."
+    ],
+    "details": [
+      "1 3/4 lb high-carbon steel head",
+      "Hickory handle with a linseed oil finish",
+      "Wooden wedge with a steel pin",
+      "Leather edge mask included",
+      "Each axe is stamped by its maker"
+    ],
+    "care": "Keep the head dry and wipe it with oil now and then. Oil the handle once a season.",
+    "images": ["/products/hand-forged-camp-axe.svg", "/products/hand-forged-camp-axe-2.svg"],
+    "options": [
+      {
+        "name": "Handle",
+        "values": ["19 inches", { "label": "26 inches", "add": 30 }]
+      }
+    ],
+    "leadTime": "Made in 4 to 6 weeks",
+    "shipping": "medium",
+    "featured": true
+  },
+  {
+    "slug": "folding-camp-stool",
+    "name": "Folding Camp Stool",
+    "collection": "ybc-camping-gear",
+    "price": 120,
+    "summary": "A three-legged ash and canvas stool that folds to the size of a rolled newspaper.",
+    "description": [
+      "Three turned ash legs pivot on a single brass bolt, with a waxed canvas seat stitched to leather corner pockets.",
+      "It is low, stable on uneven ground and comfortable for a long sit by the fire."
+    ],
+    "details": [
+      "White ash legs, oil finish",
+      "18 oz waxed canvas seat, leather corners",
+      "Solid brass hardware",
+      "Seat height 16 inches",
+      "Holds 250 lb"
+    ],
+    "care": "Keep the bolt snug. Oil the legs once a season if the stool lives outside.",
+    "images": ["/products/folding-camp-stool.svg", "/products/folding-camp-stool-2.svg"],
+    "options": [
+      {
+        "name": "Seat colour",
+        "values": ["Field tan", "Spruce"]
+      }
+    ],
+    "leadTime": "Made in 2 to 3 weeks",
+    "shipping": "medium",
+    "featured": true
+  },
+  {
+    "slug": "canvas-camp-hammock",
+    "name": "Canvas Camp Hammock",
+    "collection": "ybc-camping-gear",
+    "price": 135,
+    "summary": "A heavy cotton canvas hammock with rope ends, made for long afternoons between two trees.",
+    "description": [
+      "Sewn from a single length of canvas with reinforced, triple-stitched ends. It is roomier and far quieter than a nylon hammock.",
+      "It comes with two lengths of rope and packs into its own canvas sack."
+    ],
+    "details": [
+      "10 oz cotton duck canvas",
+      "Bed about 84 x 48 inches",
+      "Brass grommets and braided rope ends",
+      "Two 10 foot hanging ropes included",
+      "Holds 300 lb"
+    ],
+    "care": "Let it dry fully before packing it away. Spot clean with cold water.",
+    "images": ["/products/canvas-camp-hammock.svg", "/products/canvas-camp-hammock-2.svg"],
+    "options": [
+      {
+        "name": "Colour",
+        "values": ["Spruce", "Field tan"]
+      }
+    ],
+    "leadTime": "Made in 2 to 3 weeks",
+    "shipping": "medium"
+  },
+  {
+    "slug": "waxed-canvas-tote-bag",
+    "name": "Waxed Canvas Tote Bag",
+    "collection": "ybc-camping-gear",
+    "price": 95,
+    "summary": "A waxed canvas tote with leather handles and a reinforced base, for groceries, tools or a weekend away.",
+    "description": [
+      "Heavy waxed canvas shrugs off rain and wears in instead of wearing out. The base is a double layer and the handles are riveted on.",
+      "There is one pocket outside and one inside for keys and a phone."
+    ],
+    "details": [
+      "18 oz waxed canvas",
+      "Vegetable-tanned leather handles, riveted",
+      "Double-layer base",
+      "About 16 x 14 x 6 inches",
+      "Outside and inside pockets"
+    ],
+    "care": "Brush off dirt and wipe with a damp cloth. Do not machine wash. Re-wax when water stops beading.",
+    "images": ["/products/waxed-canvas-tote-bag.svg", "/products/waxed-canvas-tote-bag-2.svg"],
+    "options": [
+      {
+        "name": "Colour",
+        "values": ["Field tan", "Spruce", "Charcoal"]
+      }
+    ],
+    "leadTime": "Made in 1 to 2 weeks",
+    "shipping": "small"
+  },
+  {
+    "slug": "camp-kitchen-roll",
+    "name": "Camp Kitchen Roll",
+    "collection": "ybc-camping-gear",
+    "price": 58,
+    "summary": "A canvas roll that keeps knives, utensils and a spatula together and off the picnic table.",
+    "description": [
+      "Seven pockets in a mix of widths, a fold-over flap so nothing slides out, and a leather strap to cinch it shut.",
+      "Unroll it and hang it from a branch or a tarp line by the two brass grommets."
+    ],
+    "details": [
+      "12 oz waxed canvas",
+      "Seven pockets, flap closure",
+      "Leather strap with brass buckle",
+      "About 20 x 16 inches open",
+      "Utensils not included"
+    ],
+    "care": "Wipe clean with a damp cloth and let it air dry before rolling.",
+    "images": ["/products/camp-kitchen-roll.svg", "/products/camp-kitchen-roll-2.svg"],
+    "leadTime": "Made in 1 to 2 weeks",
+    "shipping": "small"
+  },
+  {
+    "slug": "hand-carved-wooden-spoon",
+    "name": "Hand-Carved Wooden Spoon",
+    "collection": "ybc-camping-gear",
+    "price": 28,
+    "summary": "A cooking spoon carved by hand from a single piece of hardwood, for the camp pot or the kitchen at home.",
+    "description": [
+      "Each spoon is split from a log, roughed out with an axe and finished with a knife, so the grain runs the full length and the spoon stays strong.",
+      "No two come out quite the same."
+    ],
+    "details": [
+      "About 11 inches long",
+      "Carved from one piece, following the grain",
+      "Finished with food-safe oil",
+      "Shape and figure vary from spoon to spoon"
+    ],
+    "care": "Hand wash and dry. Rub in a little cooking oil when it looks pale.",
+    "images": ["/products/hand-carved-wooden-spoon.svg", "/products/hand-carved-wooden-spoon-2.svg"],
+    "options": [
+      {
+        "name": "Wood",
+        "values": ["Maple", "Cherry", "Walnut"]
+      }
+    ],
+    "leadTime": "Made in 1 to 2 weeks",
+    "shipping": "small"
+  },
+  {
+    "slug": "fire-starter-flint",
+    "name": "Fire Starter Flint",
+    "collection": "ybc-camping-gear",
+    "price": 24,
+    "summary": "A ferro rod with a hardwood handle and a steel striker. It throws sparks in rain, wind and cold.",
+    "description": [
+      "Scrape the striker down the rod and it showers hot sparks onto your tinder. It works wet and never runs out of fuel.",
+      "The handle is turned from hardwood offcuts and the striker rides along on a waxed cord."
+    ],
+    "details": [
+      "3/8 inch ferrocerium rod, 4 inches long",
+      "Turned hardwood handle",
+      "Hardened steel striker",
+      "Waxed cotton cord",
+      "Good for thousands of strikes"
+    ],
+    "care": "Scrape off the black coating before the first use. Dry it before storing.",
+    "images": ["/products/fire-starter-flint.svg", "/products/fire-starter-flint-2.svg"],
+    "leadTime": "Made in 1 to 2 weeks",
+    "shipping": "small"
+  },
+  {
+    "slug": "lighter-buddy",
+    "name": "Lighter Buddy",
+    "collection": "ybc-camping-gear",
+    "price": 38,
+    "summary": "A metal sleeve that holds a pocket lighter and carries a small fold-out knife, so both are always in the same place.",
+    "description": [
+      "Slide a standard pocket lighter into the sleeve and it is protected from drops, damp and the bottom of your pack.",
+      "A small blade folds out from the side for cutting cord, shaving tinder and opening packets."
+    ],
+    "details": [
+      "Stainless steel sleeve",
+      "Fits a standard full-size pocket lighter",
+      "2 inch fold-out blade",
+      "Lanyard hole",
+      "Lighter not included"
+    ],
+    "care": "Rinse and dry after a wet trip. A drop of oil on the blade pivot keeps it smooth.",
+    "images": ["/products/lighter-buddy.svg", "/products/lighter-buddy-2.svg"],
+    "options": [
+      {
+        "name": "Finish",
+        "values": ["Brushed steel", "Blackened"]
+      }
+    ],
+    "leadTime": "Made in 1 to 2 weeks",
+    "shipping": "small"
+  },
+  {
+    "slug": "cedar-sage-soap",
+    "name": "Cedar and Sage Soap",
+    "collection": "moms-soap",
+    "price": 9,
+    "summary": "A woodsy bar scented with cedarwood and sage essential oils, coloured with green clay.",
+    "description": [
+      "The bar that started it all. It smells like a walk in the woods after rain and leaves your hands clean without drying them out.",
+      "Made by the cold process method and cured for six weeks so each bar is hard and long lasting."
+    ],
+    "details": [
+      "About 130 g per bar",
+      "Olive oil, coconut oil, shea butter, cedarwood and sage essential oils, French green clay",
+      "No synthetic fragrance, colour or preservatives",
+      "Wrapped in a recyclable paper band"
+    ],
+    "care": "Keep it on a draining dish between uses and it will last much longer.",
+    "images": ["/products/cedar-sage-soap.svg", "/products/cedar-sage-soap-2.svg"],
+    "options": [
+      {
+        "name": "Quantity",
+        "values": ["Single bar", { "label": "Box of 3", "add": 16 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small",
+    "featured": true
+  },
+  {
+    "slug": "oatmeal-honey-soap",
+    "name": "Oatmeal, Milk and Honey Soap",
+    "collection": "moms-soap",
+    "price": 9,
+    "summary": "A gentle, unscented bar with ground oats, goat milk and local honey.",
+    "description": [
+      "The mildest bar we make. Finely ground oats give a light scrub, and goat milk and honey make the lather creamy.",
+      "With no added scent, it is the one we suggest for sensitive skin."
+    ],
+    "details": [
+      "About 130 g per bar",
+      "Olive oil, coconut oil, goat milk, shea butter, ground oats, honey",
+      "Unscented",
+      "Wrapped in a recyclable paper band"
+    ],
+    "care": "Keep it on a draining dish between uses.",
+    "images": ["/products/oatmeal-honey-soap.svg", "/products/oatmeal-honey-soap-2.svg"],
+    "options": [
+      {
+        "name": "Quantity",
+        "values": ["Single bar", { "label": "Box of 3", "add": 16 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "lavender-garden-soap",
+    "name": "Lavender Garden Soap",
+    "collection": "moms-soap",
+    "price": 9,
+    "summary": "A calming lavender bar topped with dried buds from the garden. Back when the next batch has cured.",
+    "description": [
+      "Scented with lavender essential oil and tinted a soft purple with alkanet root.",
+      "This one sells out between batches. It needs six weeks to cure, so check back soon."
+    ],
+    "details": [
+      "About 130 g per bar",
+      "Olive oil, coconut oil, shea butter, lavender essential oil, alkanet root, dried lavender",
+      "No synthetic fragrance or colour"
+    ],
+    "care": "Keep it on a draining dish between uses.",
+    "images": ["/products/lavender-garden-soap.svg", "/products/lavender-garden-soap-2.svg"],
+    "leadTime": "Ships in 3 to 5 days",
+    "stock": 0,
+    "shipping": "small"
+  },
+  {
+    "slug": "soap-sampler-box",
+    "name": "Soap Sampler Box",
+    "collection": "moms-soap",
+    "price": 48,
+    "compareAtPrice": 54,
+    "summary": "Six full-size bars in a gift box. Our pick of whatever is freshly cured.",
+    "description": [
+      "A good way to find a favourite or to give as a gift. Each box has six different bars chosen from the current batches.",
+      "If there is a scent you love or one you would rather skip, leave a note at checkout."
+    ],
+    "details": [
+      "Six bars, about 130 g each",
+      "Kraft gift box with a paper wrap",
+      "Ingredient card included",
+      "Selection changes with the season"
+    ],
+    "images": ["/products/soap-sampler-box.svg", "/products/soap-sampler-box-2.svg"],
+    "leadTime": "Ships in 3 to 5 days",
+    "stock": 4,
+    "shipping": "small"
+  },
+  {
+    "slug": "anu-video-game",
+    "name": "Anu",
+    "collection": "pangea-products",
+    "category": "Video games",
+    "price": 35,
+    "summary": "The video game from Pangea, in a boxed physical edition.",
+    "description": [
+      "Sample listing. Replace this with what Anu is about, the platforms it runs on and what comes in the box."
+    ],
+    "details": ["Boxed physical copy", "Collector's edition adds extras of your choosing"],
+    "images": ["/products/anu-video-game.svg", "/products/anu-video-game-2.svg"],
+    "options": [
+      {
+        "name": "Edition",
+        "values": ["Standard", { "label": "Collector's", "add": 30 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small",
+    "featured": true
+  },
+  {
+    "slug": "book-one",
+    "name": "Book One",
+    "collection": "pangea-products",
+    "category": "Books",
+    "price": 22,
+    "summary": "Sample book listing. Available in paperback and hardcover.",
+    "description": [
+      "Sample listing. Replace this with the book's title, what it is about, the page count and a line about the author."
+    ],
+    "details": ["Paperback with a matte cover", "Hardcover with a sewn binding"],
+    "images": ["/products/book-one.svg", "/products/book-one-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["Paperback", { "label": "Hardcover", "add": 14 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "book-two",
+    "name": "Book Two",
+    "collection": "pangea-products",
+    "category": "Books",
+    "price": 22,
+    "summary": "Sample book listing. Available in paperback and hardcover.",
+    "description": [
+      "Sample listing. Replace this with the book's title, what it is about, the page count and a line about the author."
+    ],
+    "details": ["Paperback with a matte cover", "Hardcover with a sewn binding"],
+    "images": ["/products/book-two.svg", "/products/book-two-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["Paperback", { "label": "Hardcover", "add": 14 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "book-three",
+    "name": "Book Three",
+    "collection": "pangea-products",
+    "category": "Books",
+    "price": 22,
+    "summary": "Sample book listing. Available in paperback and hardcover.",
+    "description": [
+      "Sample listing. Replace this with the book's title, what it is about, the page count and a line about the author."
+    ],
+    "details": ["Paperback with a matte cover", "Hardcover with a sewn binding"],
+    "images": ["/products/book-three.svg", "/products/book-three-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["Paperback", { "label": "Hardcover", "add": 14 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "pangea-prints",
+    "name": "Pangea Prints",
+    "collection": "pangea-products",
+    "category": "Prints and notebooks",
+    "price": 65,
+    "summary": "Hand-pulled prints from Pangea. Choose an edition to see it.",
+    "description": [
+      "Each edition is carved by hand and printed one sheet at a time, so no two prints are quite the same.",
+      "Pick an edition above and the photos change to show it. Every print is signed and numbered."
+    ],
+    "details": [
+      "Oil-based relief ink on heavy cotton paper",
+      "Signed and numbered",
+      "Ships flat between boards, unframed",
+      "Both sizes fit standard frames"
+    ],
+    "care": "Frame behind UV glass and keep out of direct sun.",
+    "images": [
+      "/products/coast-mountains-linocut.svg",
+      "/products/pangea-letterpress-map.svg",
+      "/products/old-growth-print.svg"
+    ],
+    "options": [
+      {
+        "name": "Edition",
+        "values": [
+          {
+            "label": "Coast Mountains",
+            "images": ["/products/coast-mountains-linocut.svg", "/products/coast-mountains-linocut-2.svg"]
+          },
+          {
+            "label": "Pangea Map",
+            "add": 20,
+            "images": ["/products/pangea-letterpress-map.svg", "/products/pangea-letterpress-map-2.svg"]
+          },
+          {
+            "label": "Old Growth",
+            "images": ["/products/old-growth-print.svg", "/products/old-growth-print-2.svg"]
+          }
+        ]
+      },
+      {
+        "name": "Size",
+        "values": ["8 x 10 in", { "label": "11 x 14 in", "add": 30 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small",
+    "featured": true
+  },
+  {
+    "slug": "pangea-notebooks",
+    "name": "Pangea Notebooks",
+    "collection": "pangea-products",
+    "category": "Prints and notebooks",
+    "price": 24,
+    "summary": "Stitched notebooks with letterpress covers, in four styles from pocket size to a day planner.",
+    "description": [
+      "The covers are printed by letterpress and the pages are sewn, not stapled, so they lie flat and stay put.",
+      "Pick a style above and the photos change to show it."
+    ],
+    "details": [
+      "Small: set of three, 3 1/2 x 5 1/2 inches, 48 pages each",
+      "Medium: 5 3/4 x 8 1/4 inches, 96 pages",
+      "Day planner: undated, a week to a spread, with tabbed months",
+      "Music notation: ten staves to a page, 64 pages",
+      "Acid-free cream paper throughout"
+    ],
+    "images": [
+      "/products/pocket-field-notebooks.svg",
+      "/products/notebook-medium.svg",
+      "/products/notebook-day-planner.svg",
+      "/products/notebook-music-notation.svg"
+    ],
+    "options": [
+      {
+        "name": "Style",
+        "values": [
+          {
+            "label": "Small",
+            "images": ["/products/pocket-field-notebooks.svg", "/products/pocket-field-notebooks-2.svg"]
+          },
+          {
+            "label": "Medium",
+            "add": 4,
+            "images": ["/products/notebook-medium.svg", "/products/notebook-medium-2.svg"]
+          },
+          {
+            "label": "Day planner",
+            "add": 14,
+            "images": ["/products/notebook-day-planner.svg", "/products/notebook-day-planner-2.svg"]
+          },
+          {
+            "label": "Music notation",
+            "add": 8,
+            "images": ["/products/notebook-music-notation.svg", "/products/notebook-music-notation-2.svg"]
+          }
+        ]
+      }
+    ],
+    "leadTime": "Made in 1 to 2 weeks",
+    "shipping": "small"
+  },
+  {
+    "slug": "diploids-album-one",
+    "name": "Diploids: Album One",
+    "collection": "music",
+    "category": "Albums",
+    "price": 15,
+    "summary": "Sample album listing for Diploids. Available on CD, cassette and vinyl.",
+    "description": [
+      "Sample listing. Replace this with the album title, the story behind it, the track list and the credits."
+    ],
+    "details": ["CD in a printed card sleeve", "Cassette with a printed insert", "Vinyl LP with a printed inner sleeve"],
+    "images": ["/products/diploids-album-one.svg", "/products/diploids-album-one-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["CD", "Cassette", { "label": "Vinyl LP", "add": 20 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "thunes-album-one",
+    "name": "Thunes: Album One",
+    "collection": "music",
+    "category": "Albums",
+    "price": 15,
+    "summary": "Sample album listing for Thunes. Available on CD, cassette and vinyl.",
+    "description": [
+      "Sample listing. Replace this with the album title, the story behind it, the track list and the credits."
+    ],
+    "details": ["CD in a printed card sleeve", "Cassette with a printed insert", "Vinyl LP with a printed inner sleeve"],
+    "images": ["/products/thunes-album-one.svg", "/products/thunes-album-one-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["CD", "Cassette", { "label": "Vinyl LP", "add": 20 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "side-projects-album-one",
+    "name": "Side Projects: Album One",
+    "collection": "music",
+    "category": "Albums",
+    "price": 15,
+    "summary": "Sample album listing for Side Projects. Available on CD, cassette and vinyl.",
+    "description": [
+      "Sample listing. Replace this with the album title, the story behind it, the track list and the credits."
+    ],
+    "details": ["CD in a printed card sleeve", "Cassette with a printed insert", "Vinyl LP with a printed inner sleeve"],
+    "images": ["/products/side-projects-album-one.svg", "/products/side-projects-album-one-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["CD", "Cassette", { "label": "Vinyl LP", "add": 20 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "ybc-album-one",
+    "name": "YBC: Album One",
+    "collection": "music",
+    "category": "Albums",
+    "price": 15,
+    "summary": "Sample album listing for YBC. Available on CD, cassette and vinyl.",
+    "description": [
+      "Sample listing. Replace this with the album title, the story behind it, the track list and the credits."
+    ],
+    "details": ["CD in a printed card sleeve", "Cassette with a printed insert", "Vinyl LP with a printed inner sleeve"],
+    "images": ["/products/ybc-album-one.svg", "/products/ybc-album-one-2.svg"],
+    "options": [
+      {
+        "name": "Format",
+        "values": ["CD", "Cassette", { "label": "Vinyl LP", "add": 20 }]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "band-t-shirts",
+    "name": "Band T-Shirts",
+    "collection": "music",
+    "category": "Merch",
+    "price": 32,
+    "summary": "Heavyweight cotton tees, screen printed by hand. Choose a design to see it.",
+    "description": [
+      "Sample listing. Replace this with the story behind each design and how the shirts fit.",
+      "Pick a design above and the photos change to show it."
+    ],
+    "details": ["Heavyweight cotton", "Screen printed by hand", "Unisex fit"],
+    "care": "Wash cold, inside out. Hang to dry.",
+    "images": ["/products/tee-diploids.svg", "/products/tee-thunes.svg", "/products/tee-ybc.svg"],
+    "options": [
+      {
+        "name": "Design",
+        "values": [
+          { "label": "Diploids", "images": ["/products/tee-diploids.svg", "/products/tee-diploids-2.svg"] },
+          { "label": "Thunes", "images": ["/products/tee-thunes.svg", "/products/tee-thunes-2.svg"] },
+          { "label": "YBC", "images": ["/products/tee-ybc.svg", "/products/tee-ybc-2.svg"] }
+        ]
+      },
+      {
+        "name": "Size",
+        "values": ["S", "M", "L", "XL", "XXL"]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "embroidered-patches",
+    "name": "Embroidered Patches",
+    "collection": "music",
+    "category": "Merch",
+    "price": 9,
+    "summary": "Embroidered patches with an iron-on back, one for each band.",
+    "description": [
+      "Sample listing. Replace this with the story behind the designs and where people tend to put them."
+    ],
+    "details": ["3 inches across", "Embroidered with a merrowed edge", "Iron-on backing, or sew it on"],
+    "images": ["/products/embroidered-patches.svg", "/products/embroidered-patches-2.svg"],
+    "options": [
+      {
+        "name": "Design",
+        "values": ["Diploids", "Thunes", "YBC"]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "mixtapes",
+    "name": "Mixtapes",
+    "collection": "music",
+    "category": "Merch",
+    "price": 12,
+    "summary": "Hand-dubbed cassette mixtapes with printed inserts.",
+    "description": [
+      "Sample listing. Replace this with what is on each tape and who put it together."
+    ],
+    "details": ["Cassette in a clear case", "Printed insert with the track list", "Dubbed in small runs"],
+    "images": ["/products/mixtapes.svg", "/products/mixtapes-2.svg"],
+    "options": [
+      {
+        "name": "Volume",
+        "values": ["Vol. 1", "Vol. 2", "Vol. 3"]
+      }
+    ],
+    "leadTime": "Ships in 3 to 5 days",
+    "readyToShip": true,
+    "shipping": "small"
+  },
+  {
+    "slug": "room-808",
+    "name": "Room 808",
+    "collection": "music",
+    "category": "Software",
+    "price": 49,
+    "summary": "Music production software. A digital download, sent by email.",
+    "description": [
+      "Sample listing. Replace this with what Room 808 does, what it runs on and what is included."
+    ],
+    "details": ["Digital download", "Download link sent by email after purchase"],
+    "images": ["/products/room-808.svg", "/products/room-808-2.svg"],
+    "leadTime": "Download link emailed within 1 business day",
+    "readyToShip": true,
+    "shipping": "digital"
+  },
+  {
+    "slug": "music-video-one",
+    "name": "Music Video One",
+    "collection": "music",
+    "category": "Music videos",
+    "notForSale": true,
+    "summary": "Sample listing. Add a YouTube or Vimeo link and the video plays on this page.",
+    "description": [
+      "Sample listing. Replace this with the song, who made the video and where it was shot."
+    ],
+    "images": ["/products/music-video-one.svg"]
+  },
+  {
+    "slug": "music-video-two",
+    "name": "Music Video Two",
+    "collection": "music",
+    "category": "Music videos",
+    "notForSale": true,
+    "summary": "Sample listing. Add a YouTube or Vimeo link and the video plays on this page.",
+    "description": [
+      "Sample listing. Replace this with the song, who made the video and where it was shot."
+    ],
+    "images": ["/products/music-video-two.svg"]
+  },
+  {
+    "slug": "music-video-three",
+    "name": "Music Video Three",
+    "collection": "music",
+    "category": "Music videos",
+    "notForSale": true,
+    "summary": "Sample listing. Add a YouTube or Vimeo link and the video plays on this page.",
+    "description": [
+      "Sample listing. Replace this with the song, who made the video and where it was shot."
+    ],
+    "images": ["/products/music-video-three.svg"]
+  }
+]

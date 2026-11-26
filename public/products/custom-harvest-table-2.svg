@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="230 300 540 540" role="img">
+  <rect width="1000" height="1000" fill="#EADFCB"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#DDCDB2"/>
+  <ellipse cx="500" cy="840" rx="380" ry="16" fill="#3B2F22" opacity="0.18"/>
+  <rect x="285" y="646" width="430" height="26" fill="#8A5A35"/>
+  <g fill="#9A6B40">
+    <rect x="236" y="506" width="48" height="296"/>
+    <rect x="176" y="796" width="168" height="36" rx="8"/>
+    <rect x="190" y="506" width="140" height="30"/>
+    <rect x="716" y="506" width="48" height="296"/>
+    <rect x="656" y="796" width="168" height="36" rx="8"/>
+    <rect x="670" y="506" width="140" height="30"/>
+  </g>
+  <rect x="110" y="466" width="780" height="42" rx="6" fill="#C59A66"/>
+  <rect x="110" y="494" width="780" height="14" rx="6" fill="#B98652"/>
+  <g stroke="#B98652" stroke-width="3"><path d="M150 480h260M470 484h300"/></g>
+</svg>

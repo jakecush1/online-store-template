@@ -1,26 +1,201 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+  The whole look of the store is set here. Change a colour once and it
+  changes everywhere. Fonts are chosen in app/layout.tsx.
+*/
+@theme {
+  --color-paper: #faf7f2; /* page background */
+  --color-sand: #f1ebe1; /* panels and image backgrounds */
+  --color-line: #e2d9cb; /* borders and dividers */
+  --color-ink: #24211d; /* main text */
+  --color-muted: #6e665c; /* secondary text */
+  --color-spruce: #26392f; /* buttons and links */
+  --color-spruce-dark: #18261f; /* button hover */
+  --color-clay: #a84a24; /* sale prices, low-stock and error notes */
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-body), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-heading), ui-serif, Georgia, serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-spruce);
+    outline-offset: 2px;
+  }
+
+  button,
+  summary,
+  select,
+  label[for] {
+    cursor: pointer;
+  }
+
+  button:disabled {
+    cursor: not-allowed;
+  }
+
+  /* The cart and menu drawers are native <dialog> elements. */
+  dialog::backdrop {
+    background: rgb(36 33 29 / 0.45);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@layer components {
+  /* Small uppercase label used for navigation and section eyebrows. */
+  .label {
+    font-size: 0.75rem;
+    line-height: 1rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    min-height: 3rem;
+    padding: 0.75rem 1.75rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    text-align: center;
+    transition:
+      background-color 150ms,
+      color 150ms,
+      border-color 150ms;
+  }
+
+  .btn-primary {
+    background: var(--color-spruce);
+    color: var(--color-paper);
+    border: 1px solid var(--color-spruce);
+  }
+
+  .btn-primary:hover:not(:disabled) {
+    background: var(--color-spruce-dark);
+  }
+
+  .btn-outline {
+    background: transparent;
+    color: var(--color-ink);
+    border: 1px solid var(--color-ink);
+  }
+
+  .btn-outline:hover:not(:disabled) {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  .btn:disabled {
+    opacity: 0.5;
+  }
+
+  .field {
+    display: block;
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.625rem 0.875rem;
+    background: white;
+    border: 1px solid var(--color-line);
+    font-size: 1rem;
+    color: var(--color-ink);
+  }
+
+  .field:focus {
+    border-color: var(--color-spruce);
+    outline: 1px solid var(--color-spruce);
+    outline-offset: 0;
+  }
+
+  .field::placeholder {
+    color: #a39a8d;
+  }
+
+  .link {
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 3px;
+  }
+
+  .link:hover {
+    color: var(--color-spruce);
+  }
+
+  .container-page {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+
+  @media (min-width: 768px) {
+    .container-page {
+      padding-inline: 2.5rem;
+    }
+  }
+}
+
+/* Side drawers (cart and mobile menu). */
+html:has(dialog[open]) {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  dialog.drawer-right[open] {
+    animation: drawer-in-right 220ms ease-out;
+  }
+
+  dialog.drawer-left[open] {
+    animation: drawer-in-left 220ms ease-out;
+  }
+
+  dialog.drawer[open]::backdrop {
+    animation: backdrop-in 220ms ease-out;
+  }
+}
+
+@keyframes drawer-in-right {
+  from {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes drawer-in-left {
+  from {
+    transform: translateX(-100%);
+  }
+}
+
+@keyframes backdrop-in {
+  from {
+    opacity: 0;
+  }
 }

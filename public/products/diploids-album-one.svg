@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img">
+  <rect width="1000" height="1000" fill="#E4DDE4"/>
+  <path d="M230 1000V450a270 270 0 0 1 540 0v550Z" fill="#D3C8D5"/>
+  <ellipse cx="530" cy="800" rx="320" ry="16" fill="#3B2F22" opacity="0.18"/>
+  <circle cx="648" cy="524" r="206" fill="#1C1C1E"/>
+  <g fill="none" stroke="#333336" stroke-width="3"><circle cx="648" cy="524" r="176"/><circle cx="648" cy="524" r="146"/><circle cx="648" cy="524" r="116"/></g>
+  <circle cx="648" cy="524" r="68" fill="#C96F4A"/>
+  <circle cx="648" cy="524" r="8" fill="#E4DDE4"/>
+  <g transform="rotate(-4 430 520)">
+    <rect x="220" y="310" width="420" height="420" fill="#23364A"/>
+    <clipPath id="sleeve"><rect x="220" y="310" width="420" height="420"/></clipPath>
+    <g clip-path="url(#sleeve)"><g fill="none" stroke="#C96F4A" stroke-width="14"><circle cx="430" cy="520" r="150"/><circle cx="430" cy="520" r="104"/><circle cx="430" cy="520" r="58"/></g><circle cx="430" cy="520" r="20" fill="#C96F4A"/></g>
+    <rect x="246" y="336" width="120" height="10" fill="#C96F4A"/>
+    <rect x="246" y="356" width="70" height="6" fill="#C96F4A" opacity="0.7"/>
+  </g>
+</svg>
