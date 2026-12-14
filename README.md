@@ -1,5 +1,7 @@
 # Handmade store template
 
+**Live demo:** [jakecushway.ca/webstore-template](https://www.jakecushway.ca/webstore-template)
+
 An online store for handmade, made-to-order goods. Products live in a JSON file, customers pay by card, Apple Pay, Google Pay, PayPal or Interac e-Transfer, and nothing in the stack charges a monthly fee.
 
 It ships filled in as **Made North**, a sample Canadian makers' collective with five collections (The Woodshop, YBC Camping Gear, Mom's Soap, Pangea Products, Music). The name, products, wording and artwork are all placeholders for you to replace.
@@ -289,6 +291,7 @@ Every order sends one email to you and one to the customer.
 
 2. At [vercel.com](https://vercel.com), choose **Add New > Project** and import the repository. Vercel recognises Next.js; leave the settings as they are.
 3. Under **Environment Variables**, add the same values you put in `.env.local`.
+   Also add `BASE_PATH` with an empty value. The template is set up to run its demo at `jakecushway.ca/webstore-template`, so without this your store is served under `/webstore-template` instead of at the root of your domain. (On your computer, put `BASE_PATH=` in `.env.local`, or open `http://localhost:3000/webstore-template`.)
 4. Deploy. From then on, every push to `main` updates the live site.
 5. Add your domain under **Settings > Domains**.
 

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { withBase } from "@/lib/base";
 
 // One image component for the whole store. Put photos in /public and refer to
 // them by path, e.g. "/products/cedar-birdhouse.jpg". JPG, PNG and WebP photos
@@ -18,7 +19,7 @@ type Props = {
 export function ProductImage({ src, alt, sizes, preload = false, className = "" }: Props) {
   return (
     <Image
-      src={src}
+      src={withBase(src)}
       alt={alt}
       fill
       sizes={sizes}

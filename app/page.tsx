@@ -5,6 +5,7 @@ import { ProductGrid } from "@/components/ProductCard";
 import { ProductImage } from "@/components/ProductImage";
 import { collectionHighlights, collections, featuredProducts, getCollection } from "@/lib/catalog";
 import { site } from "@/lib/site";
+import { withBase } from "@/lib/base";
 
 // Home page. All of the wording comes from content/site.json.
 
@@ -26,7 +27,7 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="relative isolate overflow-hidden bg-sand">
-        <Image src={hero.image} alt="" fill preload sizes="100vw" className="-z-10 object-cover object-bottom" />
+        <Image src={withBase(hero.image)} alt="" fill preload sizes="100vw" className="-z-10 object-cover object-bottom" />
         <div className="container-page min-h-[36rem] pb-64 pt-14 md:min-h-[44rem] md:pt-24">
           <p className="label text-spruce">{hero.eyebrow}</p>
           <h1 className="mt-4 max-w-2xl text-5xl leading-[1.05] md:text-7xl">{hero.heading}</h1>

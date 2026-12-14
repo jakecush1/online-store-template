@@ -1,5 +1,6 @@
 import siteJson from "@/content/site.json";
 import type { ParcelClass, ShippingClass } from "./types";
+import { basePath } from "./base";
 
 // Site-wide settings live in content/site.json. This file only adds types.
 // Nothing here is secret, so it is safe to import from client components.
@@ -72,6 +73,6 @@ export function siteUrl(): string {
   const explicit = process.env.NEXT_PUBLIC_SITE_URL;
   if (explicit) return explicit.replace(/\/+$/, "");
   const vercel = process.env.VERCEL_PROJECT_PRODUCTION_URL;
-  if (vercel) return `https://${vercel}`;
-  return "http://localhost:3000";
+  if (vercel) return `https://${vercel}${basePath}`;
+  return `http://localhost:3000${basePath}`;
 }

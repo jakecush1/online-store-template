@@ -7,6 +7,7 @@ import { formatMoney } from "@/lib/money";
 import { Drawer } from "./Drawer";
 import { CloseIcon } from "./Icons";
 import { QuantityStepper } from "./QuantityStepper";
+import { withBase } from "@/lib/base";
 
 export function CartDrawer() {
   const { lines, open, count, subtotal } = useCart();
@@ -42,7 +43,7 @@ export function CartDrawer() {
                   onClick={cart.close}
                   className="relative size-20 shrink-0 overflow-hidden bg-sand"
                 >
-                  <Image src={line.image} alt="" fill sizes="80px" className="object-cover" />
+                  <Image src={withBase(line.image)} alt="" fill sizes="80px" className="object-cover" />
                 </Link>
                 <div className="min-w-0 flex-1">
                   <div className="flex justify-between gap-3">

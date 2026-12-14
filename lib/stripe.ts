@@ -4,6 +4,7 @@ import { sendOrderEmails } from "./email";
 import { site } from "./site";
 import { packOrder, unpackOrder } from "./token";
 import type { Order } from "./types";
+import { basePath } from "./base";
 
 // Cards, Apple Pay and Google Pay, through Stripe's hosted Checkout page.
 // Stripe shows Apple Pay / Google Pay automatically on devices that support
@@ -84,8 +85,8 @@ export async function createStripeCheckout(order: Order, origin: string): Promis
           }
         : {}),
     },
-    success_url: `${origin}/order/stripe?session_id={CHECKOUT_SESSION_ID}`,
-    cancel_url: `${origin}/checkout`,
+    success_url: `${origin}${basePath}/order/stripe?session_id={CHECKOUT_SESSION_ID}`,
+    cancel_url: `${origin}${basePath}/checkout`,
   });
 
   if (!session.url) throw new Error("Stripe did not return a checkout URL.");

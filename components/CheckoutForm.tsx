@@ -10,6 +10,7 @@ import { formatMoney } from "@/lib/money";
 import type { PaymentOption } from "@/lib/payments";
 import { site } from "@/lib/site";
 import type { CheckoutRequest, PaymentMethod, Quote } from "@/lib/types";
+import { withBase } from "@/lib/base";
 
 /** Where the e-Transfer confirmation page finds the order that was just placed. */
 export const LAST_ORDER_KEY = "last-order";
@@ -108,7 +109,7 @@ export function CheckoutForm({ countries, provinces, states }: Props) {
     const controller = new AbortController();
     const timer = setTimeout(async () => {
       try {
-        const response = await fetch("/api/quote", {
+        const response = await fetch(withBase("/api/quote"), {
           method: "POST",
           headers: { "Content-Type": "application/json" },
           body: quoteRequest,
@@ -180,7 +181,7 @@ export function CheckoutForm({ countries, provinces, states }: Props) {
 
     try {
       const endpoint = activeMethod === "card" ? "stripe" : activeMethod;
-      const response = await fetch(`/api/checkout/${endpoint}`, {
+      const response = await fetch(withBase(`/api/checkout/${endpoint}`), {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify(payload),
@@ -410,7 +411,7 @@ export function CheckoutForm({ countries, provinces, states }: Props) {
             {lines.map((line) => (
               <li key={line.id} className="flex gap-4 py-4">
                 <div className="relative size-16 shrink-0 overflow-hidden bg-sand">
-                  <Image src={line.image} alt="" fill sizes="64px" className="object-cover" />
+                  <Image src={withBase(line.image)} alt="" fill sizes="64px" className="object-cover" />
                 </div>
                 <div className="min-w-0 flex-1">
                   <p className="font-medium">{line.name}</p>

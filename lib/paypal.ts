@@ -5,6 +5,7 @@ import { CheckoutError } from "./pricing";
 import { site } from "./site";
 import { openOrder, sealOrder } from "./token";
 import type { Order } from "./types";
+import { basePath } from "./base";
 
 // PayPal, using its redirect flow: we create a PayPal order, send the customer
 // to PayPal to approve it, and capture the money when PayPal sends them back.
@@ -145,11 +146,11 @@ function orderPayload(order: Order, returnUrl: string, cancelUrl: string, includ
 /** Create a PayPal order and return the PayPal page to send the customer to. */
 export async function createPayPalCheckout(order: Order, origin: string): Promise<string> {
   // The order itself travels (encrypted) in the return link, so nothing is stored.
-  const returnUrl = `${origin}/order/paypal?o=${sealOrder(order)}`;
+  const returnUrl = `${origin}${basePath}/order/paypal?o=${sealOrder(order)}`;
   if (returnUrl.length > MAX_RETURN_URL) {
     throw new CheckoutError("This order is too large for PayPal checkout. Please pay by card or split it in two.");
   }
-  const cancelUrl = `${origin}/checkout`;
+  const cancelUrl = `${origin}${basePath}/checkout`;
 
   let created: PayPalOrder;
   try {
